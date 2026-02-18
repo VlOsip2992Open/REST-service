@@ -1,0 +1,21 @@
+openapi: 5.0.0
+
+info:
+  title: Subscription Service API
+  description: |
+    REST API для управления подписками пользователей.
+
+    ##Возможности API
+    * CRUD операции над подписками
+    * Подсчёт суммарной стоимости с фильтрацией
+    * Пагинация при получении списка
+  version: 1.0.0
+  contact:
+    name: Go-разработчик
+    email: vladabaranovskaa6203@mail.ru
+
+servers:
+  - url: http://localhost:8080/api
+    description: Локальный сервер для разработки
+  - url: https://api.example.com/v1
+    description: Продакшн сервер
